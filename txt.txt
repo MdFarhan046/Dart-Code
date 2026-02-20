@@ -1,0 +1,13 @@
+void main(){
+  int a=10;
+  String name="Farhan";
+  print("Name is $name");
+  print("Num is:$a");//string interpulation
+   print("Hello World");
+   //lists collection of objects
+   List<int>list=[1,2,3,4];
+   print(list);
+   Map student={'name':'student1','id':10};
+
+   print(student);
+}
